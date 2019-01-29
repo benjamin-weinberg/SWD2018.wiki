@@ -5,10 +5,8 @@
 
 Build a basic GUI that will convert from:
 
-Convert between hex and binary
-hex <-> binary  
-Convert between decimal and octal
-decimal <-> octal
+Convert between hex and binary: hex <-> binary  
+Convert between decimal and octal: decimal <-> octal
 
 ### Developer Documentation
 
