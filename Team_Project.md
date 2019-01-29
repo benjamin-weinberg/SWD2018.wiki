@@ -16,7 +16,7 @@ Minimum Specifications:
 
 ### Developer Documentation
 
-Introduction:
+#### Introduction:
 
 The shopping program works using several classes. There are two classes for the Client: one class has all the necessary methods to properly interact with the server, and the other simply creates a client object and passes in the IP address of the server to be used for connections. The server also has two classes which serve a similar purpose to the client classes. Both the server and client use objects from the “Product” class, but only the server uses the “Database” class. The “Product” class makes products and has methods to get information about the product. The “Database” class has methods to interact with the database which contains all of the information including users, passwords, and products.
 
