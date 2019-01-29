@@ -29,4 +29,4 @@ UML Diagram:
 By just running the program, the program defaults to showing how many times Easter happens on each day all the way until it starts to repeat over again every 5,700,000 years. 
 
 ### Source Code
-[Click here to view Source Code](../tree/master/oral_exam1/S1_Computus_Medium/src)
+[Click here to view Source Code](../tree/master/Exam1/S1_Computus_Medium/src)
