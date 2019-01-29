@@ -10,7 +10,7 @@ Your task is to write a JAVA class that can calculate the month and day of Easte
 
 IMPORTANT: You are not allowed to use Java's Calendar class in your program.  We are aware that there is a snippet of Java code in the Wikipedia article so this restriction is to eliminate blindly copy-pasting that code.
 
-Implement the Meeus/Jones/Butcher Gregorian algorithm (https://en.wikipedia.org/wiki/Computus#Anonymous_Gregorian_algorithm (Links to an external site.)Links to an external site.) to calculate the date of Easter.  Your program should take a command-line user input of the year and output the date Easter did or will occur.
+Implement the Meeus/Jones/Butcher Gregorian algorithm (https://en.wikipedia.org/wiki/Computus#Anonymous_Gregorian_algorithm) to calculate the date of Easter.  Your program should take a command-line user input of the year and output the date Easter did or will occur.
 
 The order of the dates of Easter will repeat every 5,700,000 years.  Make a program that will calculate the dates of Easter over an entire cycle, and display the number of times Easter occurred on each calendar day.
 
