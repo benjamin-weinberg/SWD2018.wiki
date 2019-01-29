@@ -2,7 +2,7 @@
 [Home](home)
 
 ### Problem Statement
-From Wikipedia: (http://en.wikipedia.org/wiki/Computus (Links to an external site.)Links to an external site.)
+From Wikipedia: (http://en.wikipedia.org/wiki/Computus)
 
 “Computus (Latin for computation) is the calculation of the date of Easter in the Christian calendar. The name has been used for this procedure since the early Middle Ages, as it was one of the most important computations of the age.”
 
