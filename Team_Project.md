@@ -20,7 +20,7 @@ Introduction:
 
 The shopping program works using several classes. There are two classes for the Client: one class has all the necessary methods to properly interact with the server, and the other simply creates a client object and passes in the IP address of the server to be used for connections. The server also has two classes which serve a similar purpose to the client classes. Both the server and client use objects from the “Product” class, but only the server uses the “Database” class. The “Product” class makes products and has methods to get information about the product. The “Database” class has methods to interact with the database which contains all of the information including users, passwords, and products.
 
-Product Class:
+##### Product Class:
 
 The product class has a single constructor that takes in the necessary information to describe a product. The constructor parameters to make a product are strings representing a product ID, product name, price, description, and the name of the seller. These values that are passed in to the constructor initialize the final variables that define the product. Once a product is made, the following methods can be used: getId, getName, getPrice, getDescription, getSeller, and convertToAppend.
 
@@ -34,7 +34,7 @@ The product class has a single constructor that takes in the necessary informati
 
 `getSeller` - This method will return the name of the seller who is selling the product.
 
-###### Client Class:
+##### Client Class:
 
 The client class has a single constructor that takes in the IP address of the server as a parameter. The IP address is stored as a global variable to be used to connect to the server. All three GUI frames are initialized in the constructor, but only the login frame gets set up. The only frame that is set visible first is the login frame to make the user decide whether they would like to create an account, login, or simply browse the shopping server as a guest. The following methods are used to operate the client.
 
@@ -64,41 +64,41 @@ The client class has a single constructor that takes in the IP address of the se
 
 `determineMessage` - this method determines what the server wants to communicate/command the ‘Client’ class to do.
 
-###### Server class:
+##### Server class:
 
 The server class uses multithreading to handle up to four users. The users are all able to interact with the server and the server is able to relay information to and from the database. Below are the methods used.
 
 `Execute` - Create a new user by passing a valid connection to each user that connects.
 
-###### User class:
+##### User class:
 
 Establishes connection and gets the streams. This class implements runnable, so the run method is called when the executor executes.
 
 `Run` - Communicates with the client so long as the server does not terminate and close all connections.
 
-###### Database class:
+##### Database class:
 
 This class connects to the database and has the methods necessary to add information to the database or remove entries.
 
 ### User Documentation
 
-###### Initial startup:
+##### Initial startup:
 
 When ‘ClientTest’ is run, a window asking for a username and password will appear. If this is the first time accessing the shopping server, then the you can create an account, or you can continue as a guest to view the products. Otherwise, press the login button to login to your account.
 
-###### Create account or login:
+##### Create account or login:
 
 If you chose to create an account, then a new window will show up with a display for the product in the middle, and four options around. If you would like to purchase the product on display, then click the button that says “buy!” then the product will be removed from the listing. If you do not wish to buy the product displayed, then you can press “next” to view another item. If you would like to return to the previous item, then select the “previous” button. If at any point you would rather sell an item, then select the “sell” item. A new window will show up to allow you to post your product.
 
-###### Selling:
+##### Selling:
 
 To place an item on the market, you must first enter in the required product name, product price, product description, your name, and the quantity of that product.
 
-###### Done browsing or selling:
+##### Done browsing or selling:
 
 When you are done viewing and using the shopping server, then simply close out of everything.
 
-###### Added features:
+### Added features:
 
 One key feature is every buyer can be a seller, and every seller can be a buyer. Once the user logs in or creates an account, they have the choice to purchase a product, or to sell a product.
 
@@ -110,9 +110,7 @@ The database has a place to keep track of the activity and logs. These are only 
 
 An additional GUI for a guest is made to allow a user to view all of the products in the database inventory, but protects all of the products by keeping the buy and sell action out of the GUI since these are features that a user can have access to when they log in or create an account. The user always has the option to log in anytime during their browsing of the products.
 
-
-### Additional Features added
-
+**Additional Features list:**
 * Buyer can be a seller with the click of a button. All buyers can be sellers and all sellers can be buyers.
 * Database used for user and product management.
 * Seller can choose a quantity to allow them to post more than one of the same item.
