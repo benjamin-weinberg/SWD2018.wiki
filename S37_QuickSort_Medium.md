@@ -28,7 +28,8 @@ repeat until base case
 This implementation of quicksort uses the random 2 pivots as the first and last element in the array. Algorithm described above.
 
 UML Diagram:
-![uml_diagram](../blob/master/Exam2/S37_QuickSort_Medium/doc/QuickSort.png)
+
+![uml_diagram](../blob/master/Exam2/S37_QuickSort_Medium/doc/QuickSort.png?raw=true)
 
 ### User Documentation
 
