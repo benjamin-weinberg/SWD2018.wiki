@@ -2,7 +2,9 @@
 [Home](home)
 
 ### Problem Statement
-![18-20](/uploads/adafa624836e84c39e32e8f9ca73f01c/18-20.png)
+
+
+![18-20](../blob/master/Exam2/18-20_MazeTraversal_Hard/doc/18-20.png?raw=true)
 
 
 ### Developer Documentation
