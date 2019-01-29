@@ -12,7 +12,7 @@ This program has two classes, `ArabicToRomanFrame` and `Roman`. The first class 
 
 UML Diagram:
 
-![uml_diagram](../blob/master/Exam1/S10_ArabicToRomanGUI_Easy/doc/ArabicToRomanFrame.png)
+![uml_diagram](../blob/master/Exam1/S10_ArabicToRomanGUI_Easy/doc/ArabicToRomanFrame.png?raw=true)
 
 ### User Documentation
 
