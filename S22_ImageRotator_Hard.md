@@ -1,4 +1,4 @@
-# S4_ChangeComputation_Easy
+# S22_ImageRotator_Hard
 [Home](home)
 
 ### Problem Statement
