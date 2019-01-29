@@ -22,12 +22,12 @@ You can assume that the cash register has an infinite amount of each currency un
 This program has one main class called `CashDrawer`. This class has one main method called `makeChange` that will take in the price in cents and cash given in cents and will print out to console how many of each type of bill is needed to make proper change for the transaction. The `main` method provided will create a cash drawer and get input from console to show off the working class
 
 UML Diagram:
-![uml_diagram](../Exam1/S4_ChangeComputation_Easy/doc/CashDrawer.png)
+![uml_diagram](../tree/master/Exam1/S4_ChangeComputation_Easy/doc/CashDrawer.png)
 
 ### User Documentation
 From console the program will ask for an input of a price of an item, next it will ask for the total amount paid for the item. After providing those inputs to the program, it will print back to you the total amount of each change to be given to the person who paid.
 
 
 ### Source Code
-[Link to Source Code](../Exam1/S4_ChangeComputation_Easy/src/)
+[Link to Source Code](../tree/master/Exam1/S4_ChangeComputation_Easy/src/)
 
