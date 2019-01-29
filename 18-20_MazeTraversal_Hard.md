@@ -12,6 +12,7 @@
 The Maze class holds most of the logic and manipulations for the maze, the Point class was made to make it easier to navigate within the maze. Within the maze there are functions to move up, down, left, and right. The maze traversal is made using the algorithms described in the problem statement. The `mazeTraversal()` method will call each of the move functions to get the character in that space and move to it (if it was not visited before or a wall)
 
 UML Diagram:
+
 ![uml_diagram](../blob/master/Exam2/18-20_MazeTraversal_Hard/doc/Maze.png?raw=true)
 
 ### User Documentation
