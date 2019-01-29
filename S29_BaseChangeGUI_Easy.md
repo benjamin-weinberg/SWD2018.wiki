@@ -15,7 +15,8 @@ decimal <-> octal
 The class used is `Converter` which has 4 static methods, `binaryToHex()`, `hexToBinary()`, `decToOct()`, and `octToHex()`. These all take in a string of a number in their respective bases and return a string of the resulting conversion. The main method handles all of the setup and usage of the GUI. For input validation I used a try/catch block to try and convert each number, and if a `NumberFormatException` is thrown, then I know that it is not a valid input. 
 
 UML Diagram:
-![uml_diagram](../tree/master/Exam1/S29_BaseChangeGUI_Easy/doc/Converter.png?raw=true)
+
+![uml_diagram](../blob/master/Exam1/S29_BaseChangeGUI_Easy/doc/Converter.png?raw=true)
 
 ### User Documentation
 
