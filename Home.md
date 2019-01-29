@@ -19,3 +19,7 @@ Welcome to my Software Design Portfolio! This repository includes all assignment
 - [ ] [S37_QuickSort_Medium](S37_QuickSort_Medium)
 - [ ] [28-18_Blackjack_Hard](28-18_Blackjack_Hard)
 - [ ] [S22_ImageRotator_Hard](S22_ImageRotator_Hard)
+
+## Team Project
+
+- [ ] [Team Project](Team Project)
