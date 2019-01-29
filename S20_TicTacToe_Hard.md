@@ -29,6 +29,7 @@ You MUST use inheritance and polymorphism to structure your program. Your user i
 For this program, the board holds all of the functionality. It will hold the players, determine which player will go next and ask the player for their move polymorphicly, and verify the winning conditions (or tie condition). Both the Computer and Human players extend the abstract class `Player`. 
 
 UML Diagram:
+
 ![uml_diagram](../blob/master/Exam2/S20_TicTacToe_Hard/doc/Board.png?raw=true)
 
 ### User Documentation
